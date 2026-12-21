@@ -37,6 +37,5 @@
 ---
 
 ### Контакты
-[![Telegram](https://img.shields.io/badge/Telegram-@Dagon__404-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Dagon_404)
 [![Habr Career](https://img.shields.io/badge/Habr_Career-azatot__404-65A3BE?style=flat-square&logo=habr&logoColor=white)](https://career.habr.com/azatot_404)
 [![Steam](https://img.shields.io/badge/Steam-AzatotGames_(7_games)-171A21?style=flat-square&logo=steam&logoColor=white)](https://store.steampowered.com/curator/45077950)
